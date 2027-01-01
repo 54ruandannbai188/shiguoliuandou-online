@@ -4,6 +4,7 @@
   "private": true,
   "description": "史国乱斗联机版 - 单文件 Node 服务器",
   "main": "server.js",
+  "packageManager": "npm@10.8.2",
   "scripts": {
     "build": "echo skip",
     "start": "node server.js"
