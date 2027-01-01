@@ -5,6 +5,7 @@
   "description": "史国乱斗联机版 - 单文件 Node 服务器",
   "main": "server.js",
   "scripts": {
+    "build": "echo skip",
     "start": "node server.js"
   },
   "engines": {
